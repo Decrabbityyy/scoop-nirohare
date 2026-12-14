@@ -1,16 +1,16 @@
 {
-    "version": "0.3.0-preview.1.26511.1",
+    "version": "0.3.0-preview.1.26554.3",
     "description": "Cross-platform toolchain manager for user-level .NET SDK and runtime installations.",
     "homepage": "https://learn.microsoft.com/dotnet/core/tools/dotnetup/getting-started",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://ci.dot.net/public/dotnetup/0.3.0-preview.1.26511.1/dotnetup-win-x64.exe#/dotnetup.exe",
-            "hash": "sha512:00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            "url": "https://ci.dot.net/public/dotnetup/0.3.0-preview.1.26554.3/dotnetup-win-x64.exe#/dotnetup.exe",
+            "hash": "sha512:85d52b5f0f13b1cb63fb0e7a54a0402268553496153cdc8a9cebf4e9f2eef6f7414c353902de44aa51bf833bf4b4ffcc048e556db049f3742cc9ea70eca013b8"
         },
         "arm64": {
-            "url": "https://ci.dot.net/public/dotnetup/0.3.0-preview.1.26511.1/dotnetup-win-arm64.exe#/dotnetup.exe",
-            "hash": "sha512:00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+            "url": "https://ci.dot.net/public/dotnetup/0.3.0-preview.1.26554.3/dotnetup-win-arm64.exe#/dotnetup.exe",
+            "hash": "sha512:85e2d9797c3a463fba2e0b0e5e06d5de0fbdc7c13bf57ceca41906710e564c7e8bdc86926a9787d3722694c5a5f7970275078fcb716697b5f246c9869ab2f6a4"
         }
     },
     "bin": "dotnetup.exe",
