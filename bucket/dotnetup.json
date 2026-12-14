@@ -1,0 +1,56 @@
+{
+    "version": "0.3.0-preview.1.26511.1",
+    "description": "Cross-platform toolchain manager for user-level .NET SDK and runtime installations.",
+    "homepage": "https://learn.microsoft.com/dotnet/core/tools/dotnetup/getting-started",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://ci.dot.net/public/dotnetup/0.3.0-preview.1.26511.1/dotnetup-win-x64.exe#/dotnetup.exe",
+            "hash": "sha512:00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "arm64": {
+            "url": "https://ci.dot.net/public/dotnetup/0.3.0-preview.1.26511.1/dotnetup-win-arm64.exe#/dotnetup.exe",
+            "hash": "sha512:00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+        }
+    },
+    "bin": "dotnetup.exe",
+    "checkver": {
+        "script": [
+            "$u = 'https://aka.ms/dotnet/dotnetup/preview/dotnetup-win-x64.exe'",
+            "for ($i = 0; $i -lt 10; $i++) {",
+            "    $req = [Net.HttpWebRequest]::Create($u)",
+            "    $req.Method = 'HEAD'",
+            "    $req.AllowAutoRedirect = $false",
+            "    $req.UserAgent = 'Scoop'",
+            "    try { $resp = $req.GetResponse() } catch { $resp = $_.Exception.Response }",
+            "    if (-not $resp) { break }",
+            "    $loc = $resp.Headers['Location']",
+            "    $resp.Close()",
+            "    if (-not $loc) { break }",
+            "    if ($loc -notmatch '^https?://') { $loc = ([Uri]$u).GetLeftPart('Authority') + $loc }",
+            "    $u = $loc",
+            "    if ($u -match '/public/') { break }",
+            "}",
+            "$u"
+        ],
+        "regex": "dotnetup/(?<version>[^/]+)/dotnetup-win-x64\\.exe"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://ci.dot.net/public/dotnetup/$version/dotnetup-win-x64.exe#/dotnetup.exe",
+                "hash": {
+                    "url": "https://ci.dot.net/public-checksums/dotnetup/$version/dotnetup-win-x64.exe.sha512",
+                    "find": "$sha512"
+                }
+            },
+            "arm64": {
+                "url": "https://ci.dot.net/public/dotnetup/$version/dotnetup-win-arm64.exe#/dotnetup.exe",
+                "hash": {
+                    "url": "https://ci.dot.net/public-checksums/dotnetup/$version/dotnetup-win-arm64.exe.sha512",
+                    "find": "$sha512"
+                }
+            }
+        }
+    }
+}
