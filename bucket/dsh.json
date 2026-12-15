@@ -1,11 +1,11 @@
 {
-    "version": "0.3.0-rc.1",
+    "version": "0.3.0-rc.2",
     "homepage": "https://github.com/NoirHare/dsh-zip-builder",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NoirHare/dsh-zip-builder/releases/download/v0.3.0-rc.1/dsh-v0.3.0-rc.1-windows-x64.zip",
-            "hash": "c4f19faa0383fddf19ec74da452020cd0261c00b3817b149e9f8bec8525f7128"
+            "url": "https://github.com/NoirHare/dsh-zip-builder/releases/download/v0.3.0-rc.2/dsh-v0.3.0-rc.2-windows-x64.zip",
+            "hash": "88e338710fe14dc7460277908aa078ca93dadb8d728c2079950fb0a96c05a66a"
         }
     },
     "bin": "dsh.bat",
